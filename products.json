@@ -864,239 +864,239 @@
     }
   },
   {
-    "folder": "chordstream",
-    "name": "chordstream",
+    "folder": "ChordStream",
+    "name": "ChordStream",
     "category": "musica",
     "page": "https://rvisc.github.io/chordstream/",
     "store": "https://apps.microsoft.com/detail/9NMFS8MJN9JQ",
     "translations": {
       "it": {
         "short": "Riconosce gli accordi dei tuoi brani e te li mostra a tempo, per chitarra e pianoforte, con le parole della canzone.",
-        "full": "Trovare a orecchio gli accordi di una canzone richiede tempo, e quelli che si trovano in giro spesso non sono a tempo con la registrazione. chordstream parte da un file audio che hai già: ascolta il brano, riconosce gli accordi e li fa scorrere insieme alla musica, così puoi accompagnarlo con la chitarra o con il pianoforte.\n\nIMPORTA I TUOI BRANI\nTrascina un file o un'intera cartella: mp3, wav, flac, m4a, aac, ogg, opus e wma. L'analisi usa modelli di intelligenza artificiale che funzionano sul tuo PC. I brani restano in un elenco con ricerca, filtri e ordinamento, e i file originali non vengono mai modificati.\n\nACCOMPAGNA IL BRANO\nVedi in grande l'accordo da suonare, il prossimo e quanti movimenti mancano. Per ogni accordo hai lo schema per chitarra, con altre posizioni, e quello per pianoforte. Rallenta fino al 40% senza cambiare la tonalità, ripeti le battute difficili, attiva il metronomo o fai suonare gli accordi al programma, con suoni registrati da strumenti veri.\n\nPAROLE E VOCE\nchordstream riconosce le parole della canzone e ci scrive sopra gli accordi. Può anche separare la voce dalla musica: abbassa la voce e canti tu, oppure lasci solo la voce e la accompagni.\n\nCORREGGI E STAMPA\nL'analisi non è infallibile: accordi e parole si correggono con pochi clic, e puoi sempre tornare indietro. Poi stampi il foglio con gli accordi, o lo salvi in PDF.\n\nANCHE SUL TELEFONO\nCon l'app gratuita per Android, facoltativa e disponibile nel sito del programma, porti con te i brani preparati sul PC, con accordi, parole e strumenti di esercizio.\n\nTUTTO RESTA SUL TUO PC\nNessun account, nessuna pubblicità, nessuna telemetria. Il programma non si collega a Internet: brani, accordi, parole e correzioni restano nella cartella Documenti.\n\nCHE COSA NON FA\nRiconosce accordi maggiori, minori, di settima, di settima maggiore e di minore settima: quelli più complessi vengono scritti con il più vicino. Non scrive melodie, assoli o spartiti. Il risultato dipende dal brano: ascoltalo prima di farci affidamento. chordstream non contiene brani: usa solo registrazioni che hai il diritto di usare.\n\nCHE COSA SERVE\nWindows 10 (versione 1809) o Windows 11 a 64 bit, 8 GB di memoria e circa 8 GB liberi sul disco. Gli accordi di un brano sono pronti di solito in meno di un minuto. Separare la voce e riconoscere le parole richiede uno o due minuti con una scheda video NVIDIA recente, e parecchi di più senza: dipende dal PC.\n\n- Riconosce gli accordi di un brano da un file audio.\n- Gli accordi scorrono a tempo con la musica.\n- Schemi per chitarra, con più posizioni, e per pianoforte.\n- Riconosce le parole della canzone e ci scrive sopra gli accordi.\n- Separa la voce dalla musica, con un volume per ciascuna.\n- Suona gli accordi con pianoforte, chitarra acustica o classica.\n- Velocità dal 40% al 120% senza cambiare tonalità.\n- Ripetizione delle battute che scegli.\n- Metronomo che segue il tempo vero del brano.\n- Correzione di accordi e parole, con annulla e rifai.\n- Accordi scritti come C D E oppure Do Re Mi.\n- Stampa e salvataggio in PDF.\n- Importazione di intere cartelle, elenco con ricerca e filtri.\n- App gratuita per Android per portare i brani con te.\n- Funziona senza Internet, senza account, senza telemetria.\n- Interfaccia e guida in otto lingue.\n- Aggiornamenti di sicurezza per 5 anni dall'uscita di questa versione."
+        "full": "Trovare a orecchio gli accordi di una canzone richiede tempo, e quelli che si trovano in giro spesso non sono a tempo con la registrazione. ChordStream parte da un file audio che hai già: ascolta il brano, riconosce gli accordi e li fa scorrere insieme alla musica, così puoi accompagnarlo con la chitarra o con il pianoforte.\n\nIMPORTA I TUOI BRANI\nTrascina un file o un'intera cartella: mp3, wav, flac, m4a, aac, ogg, opus e wma. L'analisi usa modelli di intelligenza artificiale che funzionano sul tuo PC. I brani restano in un elenco con ricerca, filtri e ordinamento, e i file originali non vengono mai modificati.\n\nACCOMPAGNA IL BRANO\nVedi in grande l'accordo da suonare, il prossimo e quanti movimenti mancano. Per ogni accordo hai lo schema per chitarra, con altre posizioni, e quello per pianoforte. Rallenta fino al 40% senza cambiare la tonalità, ripeti le battute difficili, attiva il metronomo o fai suonare gli accordi al programma, con suoni registrati da strumenti veri.\n\nPAROLE E VOCE\nChordStream riconosce le parole della canzone e ci scrive sopra gli accordi. Può anche separare la voce dalla musica: abbassa la voce e canti tu, oppure lasci solo la voce e la accompagni.\n\nCORREGGI E STAMPA\nL'analisi non è infallibile: accordi e parole si correggono con pochi clic, e puoi sempre tornare indietro. Poi stampi il foglio con gli accordi, o lo salvi in PDF.\n\nANCHE SUL TELEFONO\nCon l'app gratuita per Android, facoltativa e disponibile nel sito del programma, porti con te i brani preparati sul PC, con accordi, parole e strumenti di esercizio.\n\nTUTTO RESTA SUL TUO PC\nNessun account, nessuna pubblicità, nessuna telemetria. Il programma non si collega a Internet: brani, accordi, parole e correzioni restano nella cartella Documenti.\n\nCHE COSA NON FA\nRiconosce accordi maggiori, minori, di settima, di settima maggiore e di minore settima: quelli più complessi vengono scritti con il più vicino. Non scrive melodie, assoli o spartiti. Il risultato dipende dal brano: ascoltalo prima di farci affidamento. ChordStream non contiene brani: usa solo registrazioni che hai il diritto di usare.\n\nCHE COSA SERVE\nWindows 10 (versione 1809) o Windows 11 a 64 bit, 8 GB di memoria e circa 8 GB liberi sul disco. Gli accordi di un brano sono pronti di solito in meno di un minuto. Separare la voce e riconoscere le parole richiede uno o due minuti con una scheda video NVIDIA recente, e parecchi di più senza: dipende dal PC.\n\n- Riconosce gli accordi di un brano da un file audio.\n- Gli accordi scorrono a tempo con la musica.\n- Schemi per chitarra, con più posizioni, e per pianoforte.\n- Riconosce le parole della canzone e ci scrive sopra gli accordi.\n- Separa la voce dalla musica, con un volume per ciascuna.\n- Suona gli accordi con pianoforte, chitarra acustica o classica.\n- Velocità dal 40% al 120% senza cambiare tonalità.\n- Ripetizione delle battute che scegli.\n- Metronomo che segue il tempo vero del brano.\n- Correzione di accordi e parole, con annulla e rifai.\n- Accordi scritti come C D E oppure Do Re Mi.\n- Stampa e salvataggio in PDF.\n- Importazione di intere cartelle, elenco con ricerca e filtri.\n- App gratuita per Android per portare i brani con te.\n- Funziona senza Internet, senza account, senza telemetria.\n- Interfaccia e guida in otto lingue.\n- Aggiornamenti di sicurezza per 5 anni dall'uscita di questa versione."
       },
       "en": {
         "short": "Recognizes the chords of your songs and shows them in time, for guitar and piano, with the words of the song.",
-        "full": "Working out the chords of a song by ear takes time, and the ones you find around are often not in time with the recording. chordstream starts from an audio file you already have: it listens to the song, recognizes the chords and scrolls them along with the music, so you can accompany it on guitar or piano.\n\nIMPORT YOUR SONGS\nDrag in a file or a whole folder: mp3, wav, flac, m4a, aac, ogg, opus and wma. The analysis uses artificial intelligence models that run on your PC. Songs stay in a list with search, filters and sorting, and the original files are never modified.\n\nPLAY ALONG\nYou see the chord to play in large type, the next one and how many beats are left. Every chord comes with a guitar diagram, with alternative positions, and a piano one. Slow down to 40% without changing the key, repeat the difficult bars, turn on the metronome or let the program play the chords, with sounds recorded from real instruments.\n\nLYRICS AND VOCALS\nchordstream recognizes the words of the song and writes the chords above them. It can also separate the vocals from the music: turn the vocals down and sing yourself, or keep only the vocals and accompany them.\n\nCORRECT AND PRINT\nThe analysis is not infallible: chords and words can be corrected in a few clicks, and you can always go back. Then print the chord sheet or save it as a PDF.\n\nON YOUR PHONE TOO\nWith the free Android app, optional and available on the program's website, you can take the songs prepared on your PC with you, with chords, words and practice tools.\n\nEVERYTHING STAYS ON YOUR PC\nNo account, no advertising, no telemetry. The program does not connect to the Internet: songs, chords, words and corrections stay in your Documents folder.\n\nWHAT IT DOES NOT DO\nIt recognizes major, minor, seventh, major seventh and minor seventh chords: more complex ones are written as the closest of these. It does not write melodies, solos or sheet music. The result depends on the song: listen to it before relying on it. chordstream contains no songs: use only recordings you are entitled to use.\n\nWHAT YOU NEED\n64-bit Windows 10 (version 1809) or Windows 11, 8 GB of memory and about 8 GB of free disk space. The chords of a song are usually ready in less than a minute. Separating the vocals and recognizing the words takes one or two minutes with a recent NVIDIA graphics card, and many more without one: it depends on the PC.\n\n- Recognizes the chords of a song from an audio file.\n- Chords scroll in time with the music.\n- Guitar diagrams, with several positions, and piano diagrams.\n- Recognizes the words of the song and writes the chords above them.\n- Separates the vocals from the music, with a volume for each.\n- Plays the chords on piano, acoustic or classical guitar.\n- Speed from 40% to 120% without changing the key.\n- Repeats the bars you choose.\n- Metronome that follows the song's real tempo.\n- Correction of chords and words, with undo and redo.\n- Chords written as C D E or Do Re Mi.\n- Printing and saving to PDF.\n- Import of whole folders, list with search and filters.\n- Free Android app to take your songs with you.\n- Works with no Internet, no account, no telemetry.\n- Interface and guide in eight languages.\n- Security updates for 5 years from the release of this version."
+        "full": "Working out the chords of a song by ear takes time, and the ones you find around are often not in time with the recording. ChordStream starts from an audio file you already have: it listens to the song, recognizes the chords and scrolls them along with the music, so you can accompany it on guitar or piano.\n\nIMPORT YOUR SONGS\nDrag in a file or a whole folder: mp3, wav, flac, m4a, aac, ogg, opus and wma. The analysis uses artificial intelligence models that run on your PC. Songs stay in a list with search, filters and sorting, and the original files are never modified.\n\nPLAY ALONG\nYou see the chord to play in large type, the next one and how many beats are left. Every chord comes with a guitar diagram, with alternative positions, and a piano one. Slow down to 40% without changing the key, repeat the difficult bars, turn on the metronome or let the program play the chords, with sounds recorded from real instruments.\n\nLYRICS AND VOCALS\nChordStream recognizes the words of the song and writes the chords above them. It can also separate the vocals from the music: turn the vocals down and sing yourself, or keep only the vocals and accompany them.\n\nCORRECT AND PRINT\nThe analysis is not infallible: chords and words can be corrected in a few clicks, and you can always go back. Then print the chord sheet or save it as a PDF.\n\nON YOUR PHONE TOO\nWith the free Android app, optional and available on the program's website, you can take the songs prepared on your PC with you, with chords, words and practice tools.\n\nEVERYTHING STAYS ON YOUR PC\nNo account, no advertising, no telemetry. The program does not connect to the Internet: songs, chords, words and corrections stay in your Documents folder.\n\nWHAT IT DOES NOT DO\nIt recognizes major, minor, seventh, major seventh and minor seventh chords: more complex ones are written as the closest of these. It does not write melodies, solos or sheet music. The result depends on the song: listen to it before relying on it. ChordStream contains no songs: use only recordings you are entitled to use.\n\nWHAT YOU NEED\n64-bit Windows 10 (version 1809) or Windows 11, 8 GB of memory and about 8 GB of free disk space. The chords of a song are usually ready in less than a minute. Separating the vocals and recognizing the words takes one or two minutes with a recent NVIDIA graphics card, and many more without one: it depends on the PC.\n\n- Recognizes the chords of a song from an audio file.\n- Chords scroll in time with the music.\n- Guitar diagrams, with several positions, and piano diagrams.\n- Recognizes the words of the song and writes the chords above them.\n- Separates the vocals from the music, with a volume for each.\n- Plays the chords on piano, acoustic or classical guitar.\n- Speed from 40% to 120% without changing the key.\n- Repeats the bars you choose.\n- Metronome that follows the song's real tempo.\n- Correction of chords and words, with undo and redo.\n- Chords written as C D E or Do Re Mi.\n- Printing and saving to PDF.\n- Import of whole folders, list with search and filters.\n- Free Android app to take your songs with you.\n- Works with no Internet, no account, no telemetry.\n- Interface and guide in eight languages.\n- Security updates for 5 years from the release of this version."
       },
       "es": {
         "short": "Reconoce los acordes de tus canciones y te los muestra a tiempo, para guitarra y piano, con la letra de la canción.",
-        "full": "Sacar de oído los acordes de una canción lleva tiempo, y los que se encuentran por ahí a menudo no van a tiempo con la grabación. chordstream parte de un archivo de audio que ya tienes: escucha la canción, reconoce los acordes y los hace avanzar junto con la música, para que puedas acompañarla con la guitarra o con el piano.\n\nIMPORTA TUS CANCIONES\nArrastra un archivo o una carpeta entera: mp3, wav, flac, m4a, aac, ogg, opus y wma. El análisis usa modelos de inteligencia artificial que funcionan en tu PC. Las canciones se quedan en una lista con búsqueda, filtros y ordenación, y los archivos originales nunca se modifican.\n\nACOMPAÑA LA CANCIÓN\nVes en grande el acorde que hay que tocar, el siguiente y cuántos tiempos faltan. Para cada acorde tienes el esquema de guitarra, con otras posiciones, y el de piano. Ralentiza hasta el 40% sin cambiar la tonalidad, repite los compases difíciles, activa el metrónomo o deja que el programa toque los acordes, con sonidos grabados de instrumentos reales.\n\nLETRA Y VOZ\nchordstream reconoce la letra de la canción y escribe los acordes encima. También puede separar la voz de la música: baja la voz y canta tú, o deja solo la voz y acompáñala.\n\nCORRIGE E IMPRIME\nEl análisis no es infalible: los acordes y la letra se corrigen con unos clics, y siempre puedes volver atrás. Luego imprimes la hoja con los acordes o la guardas en PDF.\n\nTAMBIÉN EN EL TELÉFONO\nCon la app gratuita para Android, opcional y disponible en el sitio del programa, llevas contigo las canciones preparadas en el PC, con los acordes, la letra y las herramientas de práctica.\n\nTODO SE QUEDA EN TU PC\nSin cuenta, sin publicidad, sin telemetría. El programa no se conecta a Internet: canciones, acordes, letras y correcciones se quedan en tu carpeta Documentos.\n\nQUÉ NO HACE\nReconoce acordes mayores, menores, de séptima, de séptima mayor y de menor séptima: los más complejos se escriben con el más parecido. No escribe melodías, solos ni partituras. El resultado depende de la canción: escúchalo antes de confiar en él. chordstream no contiene canciones: usa solo grabaciones que tengas derecho a utilizar.\n\nQUÉ NECESITAS\nWindows 10 (versión 1809) o Windows 11 de 64 bits, 8 GB de memoria y unos 8 GB libres en el disco. Los acordes de una canción suelen estar listos en menos de un minuto. Separar la voz y reconocer la letra requiere uno o dos minutos con una tarjeta gráfica NVIDIA reciente, y bastantes más sin ella: depende del PC.\n\n- Reconoce los acordes de una canción a partir de un archivo de audio.\n- Los acordes avanzan a tiempo con la música.\n- Esquemas de guitarra, con varias posiciones, y de piano.\n- Reconoce la letra de la canción y escribe los acordes encima.\n- Separa la voz de la música, con un volumen para cada una.\n- Toca los acordes con piano, guitarra acústica o clásica.\n- Velocidad del 40% al 120% sin cambiar la tonalidad.\n- Repetición de los compases que elijas.\n- Metrónomo que sigue el tempo real de la canción.\n- Corrección de acordes y letra, con deshacer y rehacer.\n- Acordes escritos como C D E o Do Re Mi.\n- Impresión y guardado en PDF.\n- Importación de carpetas enteras, lista con búsqueda y filtros.\n- App gratuita para Android para llevar tus canciones contigo.\n- Funciona sin Internet, sin cuenta, sin telemetría.\n- Interfaz y guía en ocho idiomas.\n- Actualizaciones de seguridad durante 5 años desde la salida de esta versión."
+        "full": "Sacar de oído los acordes de una canción lleva tiempo, y los que se encuentran por ahí a menudo no van a tiempo con la grabación. ChordStream parte de un archivo de audio que ya tienes: escucha la canción, reconoce los acordes y los hace avanzar junto con la música, para que puedas acompañarla con la guitarra o con el piano.\n\nIMPORTA TUS CANCIONES\nArrastra un archivo o una carpeta entera: mp3, wav, flac, m4a, aac, ogg, opus y wma. El análisis usa modelos de inteligencia artificial que funcionan en tu PC. Las canciones se quedan en una lista con búsqueda, filtros y ordenación, y los archivos originales nunca se modifican.\n\nACOMPAÑA LA CANCIÓN\nVes en grande el acorde que hay que tocar, el siguiente y cuántos tiempos faltan. Para cada acorde tienes el esquema de guitarra, con otras posiciones, y el de piano. Ralentiza hasta el 40% sin cambiar la tonalidad, repite los compases difíciles, activa el metrónomo o deja que el programa toque los acordes, con sonidos grabados de instrumentos reales.\n\nLETRA Y VOZ\nChordStream reconoce la letra de la canción y escribe los acordes encima. También puede separar la voz de la música: baja la voz y canta tú, o deja solo la voz y acompáñala.\n\nCORRIGE E IMPRIME\nEl análisis no es infalible: los acordes y la letra se corrigen con unos clics, y siempre puedes volver atrás. Luego imprimes la hoja con los acordes o la guardas en PDF.\n\nTAMBIÉN EN EL TELÉFONO\nCon la app gratuita para Android, opcional y disponible en el sitio del programa, llevas contigo las canciones preparadas en el PC, con los acordes, la letra y las herramientas de práctica.\n\nTODO SE QUEDA EN TU PC\nSin cuenta, sin publicidad, sin telemetría. El programa no se conecta a Internet: canciones, acordes, letras y correcciones se quedan en tu carpeta Documentos.\n\nQUÉ NO HACE\nReconoce acordes mayores, menores, de séptima, de séptima mayor y de menor séptima: los más complejos se escriben con el más parecido. No escribe melodías, solos ni partituras. El resultado depende de la canción: escúchalo antes de confiar en él. ChordStream no contiene canciones: usa solo grabaciones que tengas derecho a utilizar.\n\nQUÉ NECESITAS\nWindows 10 (versión 1809) o Windows 11 de 64 bits, 8 GB de memoria y unos 8 GB libres en el disco. Los acordes de una canción suelen estar listos en menos de un minuto. Separar la voz y reconocer la letra requiere uno o dos minutos con una tarjeta gráfica NVIDIA reciente, y bastantes más sin ella: depende del PC.\n\n- Reconoce los acordes de una canción a partir de un archivo de audio.\n- Los acordes avanzan a tiempo con la música.\n- Esquemas de guitarra, con varias posiciones, y de piano.\n- Reconoce la letra de la canción y escribe los acordes encima.\n- Separa la voz de la música, con un volumen para cada una.\n- Toca los acordes con piano, guitarra acústica o clásica.\n- Velocidad del 40% al 120% sin cambiar la tonalidad.\n- Repetición de los compases que elijas.\n- Metrónomo que sigue el tempo real de la canción.\n- Corrección de acordes y letra, con deshacer y rehacer.\n- Acordes escritos como C D E o Do Re Mi.\n- Impresión y guardado en PDF.\n- Importación de carpetas enteras, lista con búsqueda y filtros.\n- App gratuita para Android para llevar tus canciones contigo.\n- Funciona sin Internet, sin cuenta, sin telemetría.\n- Interfaz y guía en ocho idiomas.\n- Actualizaciones de seguridad durante 5 años desde la salida de esta versión."
       },
       "fr": {
         "short": "Reconnaît les accords de vos morceaux et les affiche en rythme, pour guitare et piano, avec les paroles de la chanson.",
-        "full": "Trouver à l'oreille les accords d'une chanson prend du temps, et ceux que l'on trouve ici et là ne suivent souvent pas l'enregistrement. chordstream part d'un fichier audio que vous avez déjà : il écoute le morceau, reconnaît les accords et les fait défiler avec la musique, pour que vous puissiez l'accompagner à la guitare ou au piano.\n\nIMPORTEZ VOS MORCEAUX\nFaites glisser un fichier ou un dossier entier : mp3, wav, flac, m4a, aac, ogg, opus et wma. L'analyse utilise des modèles d'intelligence artificielle qui fonctionnent sur votre PC. Les morceaux restent dans une liste avec recherche, filtres et tri, et les fichiers originaux ne sont jamais modifiés.\n\nACCOMPAGNEZ LE MORCEAU\nVous voyez en grand l'accord à jouer, le suivant et le nombre de temps restants. Chaque accord a son schéma pour guitare, avec d'autres positions, et son schéma pour piano. Ralentissez jusqu'à 40 % sans changer la tonalité, répétez les mesures difficiles, activez le métronome ou laissez le programme jouer les accords, avec des sons enregistrés sur de vrais instruments.\n\nPAROLES ET VOIX\nchordstream reconnaît les paroles de la chanson et écrit les accords au-dessus. Il peut aussi séparer la voix de la musique : baissez la voix et chantez, ou gardez seulement la voix et accompagnez-la.\n\nCORRIGEZ ET IMPRIMEZ\nL'analyse n'est pas infaillible : les accords et les paroles se corrigent en quelques clics, et vous pouvez toujours revenir en arrière. Imprimez ensuite la feuille d'accords ou enregistrez-la en PDF.\n\nAUSSI SUR LE TÉLÉPHONE\nAvec l'application gratuite pour Android, facultative et disponible sur le site du programme, emportez les morceaux préparés sur le PC, avec les accords, les paroles et les outils d'exercice.\n\nTOUT RESTE SUR VOTRE PC\nAucun compte, aucune publicité, aucune télémétrie. Le programme ne se connecte pas à Internet : morceaux, accords, paroles et corrections restent dans votre dossier Documents.\n\nCE QU'IL NE FAIT PAS\nIl reconnaît les accords majeurs, mineurs, de septième, de septième majeure et de mineur septième : les plus complexes sont écrits avec le plus proche. Il n'écrit ni mélodies, ni solos, ni partitions. Le résultat dépend du morceau : écoutez-le avant de vous y fier. chordstream ne contient pas de morceaux : n'utilisez que des enregistrements que vous avez le droit d'utiliser.\n\nCE QU'IL FAUT\nWindows 10 (version 1809) ou Windows 11 en 64 bits, 8 Go de mémoire et environ 8 Go libres sur le disque. Les accords d'un morceau sont en général prêts en moins d'une minute. Séparer la voix et reconnaître les paroles demande une ou deux minutes avec une carte graphique NVIDIA récente, et bien plus sans elle : cela dépend du PC.\n\n- Reconnaît les accords d'un morceau à partir d'un fichier audio.\n- Les accords défilent en rythme avec la musique.\n- Schémas pour guitare, avec plusieurs positions, et pour piano.\n- Reconnaît les paroles de la chanson et écrit les accords au-dessus.\n- Sépare la voix de la musique, avec un volume pour chacune.\n- Joue les accords au piano, à la guitare acoustique ou classique.\n- Vitesse de 40 % à 120 % sans changer la tonalité.\n- Répétition des mesures de votre choix.\n- Métronome qui suit le tempo réel du morceau.\n- Correction des accords et des paroles, avec annuler et rétablir.\n- Accords écrits C D E ou Do Ré Mi.\n- Impression et enregistrement en PDF.\n- Importation de dossiers entiers, liste avec recherche et filtres.\n- Application Android gratuite pour emporter vos morceaux.\n- Fonctionne sans Internet, sans compte, sans télémétrie.\n- Interface et guide en huit langues.\n- Mises à jour de sécurité pendant 5 ans à partir de la sortie de cette version."
+        "full": "Trouver à l'oreille les accords d'une chanson prend du temps, et ceux que l'on trouve ici et là ne suivent souvent pas l'enregistrement. ChordStream part d'un fichier audio que vous avez déjà : il écoute le morceau, reconnaît les accords et les fait défiler avec la musique, pour que vous puissiez l'accompagner à la guitare ou au piano.\n\nIMPORTEZ VOS MORCEAUX\nFaites glisser un fichier ou un dossier entier : mp3, wav, flac, m4a, aac, ogg, opus et wma. L'analyse utilise des modèles d'intelligence artificielle qui fonctionnent sur votre PC. Les morceaux restent dans une liste avec recherche, filtres et tri, et les fichiers originaux ne sont jamais modifiés.\n\nACCOMPAGNEZ LE MORCEAU\nVous voyez en grand l'accord à jouer, le suivant et le nombre de temps restants. Chaque accord a son schéma pour guitare, avec d'autres positions, et son schéma pour piano. Ralentissez jusqu'à 40 % sans changer la tonalité, répétez les mesures difficiles, activez le métronome ou laissez le programme jouer les accords, avec des sons enregistrés sur de vrais instruments.\n\nPAROLES ET VOIX\nChordStream reconnaît les paroles de la chanson et écrit les accords au-dessus. Il peut aussi séparer la voix de la musique : baissez la voix et chantez, ou gardez seulement la voix et accompagnez-la.\n\nCORRIGEZ ET IMPRIMEZ\nL'analyse n'est pas infaillible : les accords et les paroles se corrigent en quelques clics, et vous pouvez toujours revenir en arrière. Imprimez ensuite la feuille d'accords ou enregistrez-la en PDF.\n\nAUSSI SUR LE TÉLÉPHONE\nAvec l'application gratuite pour Android, facultative et disponible sur le site du programme, emportez les morceaux préparés sur le PC, avec les accords, les paroles et les outils d'exercice.\n\nTOUT RESTE SUR VOTRE PC\nAucun compte, aucune publicité, aucune télémétrie. Le programme ne se connecte pas à Internet : morceaux, accords, paroles et corrections restent dans votre dossier Documents.\n\nCE QU'IL NE FAIT PAS\nIl reconnaît les accords majeurs, mineurs, de septième, de septième majeure et de mineur septième : les plus complexes sont écrits avec le plus proche. Il n'écrit ni mélodies, ni solos, ni partitions. Le résultat dépend du morceau : écoutez-le avant de vous y fier. ChordStream ne contient pas de morceaux : n'utilisez que des enregistrements que vous avez le droit d'utiliser.\n\nCE QU'IL FAUT\nWindows 10 (version 1809) ou Windows 11 en 64 bits, 8 Go de mémoire et environ 8 Go libres sur le disque. Les accords d'un morceau sont en général prêts en moins d'une minute. Séparer la voix et reconnaître les paroles demande une ou deux minutes avec une carte graphique NVIDIA récente, et bien plus sans elle : cela dépend du PC.\n\n- Reconnaît les accords d'un morceau à partir d'un fichier audio.\n- Les accords défilent en rythme avec la musique.\n- Schémas pour guitare, avec plusieurs positions, et pour piano.\n- Reconnaît les paroles de la chanson et écrit les accords au-dessus.\n- Sépare la voix de la musique, avec un volume pour chacune.\n- Joue les accords au piano, à la guitare acoustique ou classique.\n- Vitesse de 40 % à 120 % sans changer la tonalité.\n- Répétition des mesures de votre choix.\n- Métronome qui suit le tempo réel du morceau.\n- Correction des accords et des paroles, avec annuler et rétablir.\n- Accords écrits C D E ou Do Ré Mi.\n- Impression et enregistrement en PDF.\n- Importation de dossiers entiers, liste avec recherche et filtres.\n- Application Android gratuite pour emporter vos morceaux.\n- Fonctionne sans Internet, sans compte, sans télémétrie.\n- Interface et guide en huit langues.\n- Mises à jour de sécurité pendant 5 ans à partir de la sortie de cette version."
       },
       "de": {
         "short": "Erkennt die Akkorde deiner Songs und zeigt sie im Takt an, für Gitarre und Klavier, mit dem Text des Songs.",
-        "full": "Die Akkorde eines Songs nach Gehör zu finden kostet Zeit, und die, die man irgendwo findet, passen oft nicht zum Takt der Aufnahme. chordstream geht von einer Audiodatei aus, die du schon hast: Es hört den Song, erkennt die Akkorde und lässt sie mit der Musik laufen, damit du ihn auf der Gitarre oder am Klavier begleiten kannst.\n\nIMPORTIERE DEINE SONGS\nZiehe eine Datei oder einen ganzen Ordner hinein: mp3, wav, flac, m4a, aac, ogg, opus und wma. Die Analyse nutzt KI-Modelle, die auf deinem PC laufen. Die Songs bleiben in einer Liste mit Suche, Filtern und Sortierung, und die Originaldateien werden nie verändert.\n\nBEGLEITE DEN SONG\nDu siehst groß den Akkord, den du spielen musst, den nächsten und wie viele Schläge noch fehlen. Zu jedem Akkord gibt es ein Griffbild für Gitarre, mit weiteren Lagen, und eines für Klavier. Verlangsame bis auf 40 %, ohne die Tonart zu ändern, wiederhole schwierige Takte, schalte das Metronom ein oder lass das Programm die Akkorde spielen, mit Klängen echter Instrumente.\n\nTEXT UND STIMME\nchordstream erkennt den Text des Songs und schreibt die Akkorde darüber. Es kann auch die Stimme von der Musik trennen: Mach die Stimme leiser und singe selbst, oder lass nur die Stimme übrig und begleite sie.\n\nKORRIGIERE UND DRUCKE\nDie Analyse ist nicht unfehlbar: Akkorde und Text korrigierst du mit wenigen Klicks, und du kannst jederzeit zurück. Danach druckst du das Akkordblatt oder speicherst es als PDF.\n\nAUCH AUF DEM HANDY\nMit der kostenlosen App für Android, die optional und auf der Website des Programms erhältlich ist, nimmst du die am PC vorbereiteten Songs mit, samt Akkorden, Text und Übungswerkzeugen.\n\nALLES BLEIBT AUF DEINEM PC\nKein Konto, keine Werbung, keine Telemetrie. Das Programm stellt keine Verbindung zum Internet her: Songs, Akkorde, Texte und Korrekturen bleiben in deinem Ordner Dokumente.\n\nWAS ES NICHT KANN\nEs erkennt Dur-, Moll-, Septakkorde, große Septakkorde und Mollseptakkorde: Komplexere werden als der ähnlichste davon geschrieben. Es schreibt keine Melodien, Soli oder Noten. Das Ergebnis hängt vom Song ab: Höre es dir an, bevor du dich darauf verlässt. chordstream enthält keine Songs: Verwende nur Aufnahmen, zu deren Nutzung du berechtigt bist.\n\nWAS DU BRAUCHST\nWindows 10 (Version 1809) oder Windows 11 mit 64 Bit, 8 GB Arbeitsspeicher und etwa 8 GB freier Speicherplatz. Die Akkorde eines Songs sind meist in weniger als einer Minute fertig. Die Stimme zu trennen und den Text zu erkennen dauert mit einer neueren NVIDIA-Grafikkarte ein bis zwei Minuten, ohne sie deutlich länger: Das hängt vom PC ab.\n\n- Erkennt die Akkorde eines Songs aus einer Audiodatei.\n- Die Akkorde laufen im Takt zur Musik.\n- Griffbilder für Gitarre, mit mehreren Lagen, und für Klavier.\n- Erkennt den Text des Songs und schreibt die Akkorde darüber.\n- Trennt die Stimme von der Musik, mit eigener Lautstärke.\n- Spielt die Akkorde auf Klavier, Akustik- oder Konzertgitarre.\n- Tempo von 40 % bis 120 %, ohne die Tonart zu ändern.\n- Wiederholung der Takte deiner Wahl.\n- Metronom, das dem echten Tempo des Songs folgt.\n- Korrektur von Akkorden und Text, mit Rückgängig und Wiederholen.\n- Akkorde als C D E oder Do Re Mi geschrieben.\n- Drucken und Speichern als PDF.\n- Import ganzer Ordner, Liste mit Suche und Filtern.\n- Kostenlose Android-App, um deine Songs mitzunehmen.\n- Funktioniert ohne Internet, ohne Konto, ohne Telemetrie.\n- Oberfläche und Anleitung in acht Sprachen.\n- Sicherheitsupdates für 5 Jahre ab Erscheinen dieser Version."
+        "full": "Die Akkorde eines Songs nach Gehör zu finden kostet Zeit, und die, die man irgendwo findet, passen oft nicht zum Takt der Aufnahme. ChordStream geht von einer Audiodatei aus, die du schon hast: Es hört den Song, erkennt die Akkorde und lässt sie mit der Musik laufen, damit du ihn auf der Gitarre oder am Klavier begleiten kannst.\n\nIMPORTIERE DEINE SONGS\nZiehe eine Datei oder einen ganzen Ordner hinein: mp3, wav, flac, m4a, aac, ogg, opus und wma. Die Analyse nutzt KI-Modelle, die auf deinem PC laufen. Die Songs bleiben in einer Liste mit Suche, Filtern und Sortierung, und die Originaldateien werden nie verändert.\n\nBEGLEITE DEN SONG\nDu siehst groß den Akkord, den du spielen musst, den nächsten und wie viele Schläge noch fehlen. Zu jedem Akkord gibt es ein Griffbild für Gitarre, mit weiteren Lagen, und eines für Klavier. Verlangsame bis auf 40 %, ohne die Tonart zu ändern, wiederhole schwierige Takte, schalte das Metronom ein oder lass das Programm die Akkorde spielen, mit Klängen echter Instrumente.\n\nTEXT UND STIMME\nChordStream erkennt den Text des Songs und schreibt die Akkorde darüber. Es kann auch die Stimme von der Musik trennen: Mach die Stimme leiser und singe selbst, oder lass nur die Stimme übrig und begleite sie.\n\nKORRIGIERE UND DRUCKE\nDie Analyse ist nicht unfehlbar: Akkorde und Text korrigierst du mit wenigen Klicks, und du kannst jederzeit zurück. Danach druckst du das Akkordblatt oder speicherst es als PDF.\n\nAUCH AUF DEM HANDY\nMit der kostenlosen App für Android, die optional und auf der Website des Programms erhältlich ist, nimmst du die am PC vorbereiteten Songs mit, samt Akkorden, Text und Übungswerkzeugen.\n\nALLES BLEIBT AUF DEINEM PC\nKein Konto, keine Werbung, keine Telemetrie. Das Programm stellt keine Verbindung zum Internet her: Songs, Akkorde, Texte und Korrekturen bleiben in deinem Ordner Dokumente.\n\nWAS ES NICHT KANN\nEs erkennt Dur-, Moll-, Septakkorde, große Septakkorde und Mollseptakkorde: Komplexere werden als der ähnlichste davon geschrieben. Es schreibt keine Melodien, Soli oder Noten. Das Ergebnis hängt vom Song ab: Höre es dir an, bevor du dich darauf verlässt. ChordStream enthält keine Songs: Verwende nur Aufnahmen, zu deren Nutzung du berechtigt bist.\n\nWAS DU BRAUCHST\nWindows 10 (Version 1809) oder Windows 11 mit 64 Bit, 8 GB Arbeitsspeicher und etwa 8 GB freier Speicherplatz. Die Akkorde eines Songs sind meist in weniger als einer Minute fertig. Die Stimme zu trennen und den Text zu erkennen dauert mit einer neueren NVIDIA-Grafikkarte ein bis zwei Minuten, ohne sie deutlich länger: Das hängt vom PC ab.\n\n- Erkennt die Akkorde eines Songs aus einer Audiodatei.\n- Die Akkorde laufen im Takt zur Musik.\n- Griffbilder für Gitarre, mit mehreren Lagen, und für Klavier.\n- Erkennt den Text des Songs und schreibt die Akkorde darüber.\n- Trennt die Stimme von der Musik, mit eigener Lautstärke.\n- Spielt die Akkorde auf Klavier, Akustik- oder Konzertgitarre.\n- Tempo von 40 % bis 120 %, ohne die Tonart zu ändern.\n- Wiederholung der Takte deiner Wahl.\n- Metronom, das dem echten Tempo des Songs folgt.\n- Korrektur von Akkorden und Text, mit Rückgängig und Wiederholen.\n- Akkorde als C D E oder Do Re Mi geschrieben.\n- Drucken und Speichern als PDF.\n- Import ganzer Ordner, Liste mit Suche und Filtern.\n- Kostenlose Android-App, um deine Songs mitzunehmen.\n- Funktioniert ohne Internet, ohne Konto, ohne Telemetrie.\n- Oberfläche und Anleitung in acht Sprachen.\n- Sicherheitsupdates für 5 Jahre ab Erscheinen dieser Version."
       },
       "zh": {
         "short": "识别歌曲中的和弦并与音乐同步显示，附吉他和钢琴指法图以及歌词。",
-        "full": "靠听来找出一首歌的和弦很费时间，而网上找到的和弦往往与录音不同步。chordstream 从你已有的音频文件出发：聆听歌曲，识别和弦，并让它们随音乐滚动，方便你用吉他或钢琴伴奏。\n\n导入你的歌曲\n拖入一个文件或整个文件夹：mp3、wav、flac、m4a、aac、ogg、opus 和 wma。分析使用在你电脑上运行的人工智能模型。歌曲保存在带有搜索、筛选和排序的列表中，原始文件绝不会被修改。\n\n为歌曲伴奏\n大字显示当前要弹的和弦、下一个和弦以及还剩几拍。每个和弦都有吉他指法图（可切换其他把位）和钢琴指法图。可放慢到 40% 而不改变音调，重复难弹的小节，打开节拍器，或让程序用真实乐器录制的音色弹奏和弦。\n\n歌词与人声\nchordstream 识别歌词，并把和弦写在歌词上方。它还可以把人声与伴奏分离：调低人声自己来唱，或只保留人声为其伴奏。\n\n修正与打印\n分析并非万无一失：只需点击几下即可修正和弦和歌词，而且随时可以撤销。然后可以打印和弦谱，或保存为 PDF。\n\n也能在手机上使用\n免费的 Android 应用为可选项，可在本程序的网站获取，让你随身携带在电脑上准备好的歌曲，以及和弦、歌词和练习工具。\n\n一切都留在你的电脑上\n没有账户，没有广告，没有遥测。程序不连接互联网：歌曲、和弦、歌词和修正都保存在你的“文档”文件夹中。\n\n它不能做什么\n它识别大三、小三、属七、大七和小七和弦：更复杂的和弦会写成其中最接近的一种。它不写旋律、独奏或乐谱。结果因歌曲而异：请先试听再使用。chordstream 不包含歌曲：请只使用你有权使用的录音。\n\n系统要求\n64 位的 Windows 10（版本 1809）或 Windows 11，8 GB 内存，以及约 8 GB 的可用磁盘空间。一首歌曲的和弦通常不到一分钟即可完成。分离人声和识别歌词在配有较新 NVIDIA 显卡时需要一到两分钟，没有显卡则需要更长时间，具体取决于电脑。\n\n- 从音频文件识别歌曲的和弦。\n- 和弦随音乐同步滚动。\n- 吉他指法图（多种把位）和钢琴指法图。\n- 识别歌词，并把和弦写在上方。\n- 分离人声与伴奏，各有独立音量。\n- 用钢琴、民谣吉他或古典吉他弹奏和弦。\n- 速度 40% 至 120%，音调不变。\n- 重复你选择的小节。\n- 节拍器跟随歌曲的真实速度。\n- 修正和弦与歌词，可撤销和重做。\n- 和弦可写成 C D E 或 Do Re Mi。\n- 打印并保存为 PDF。\n- 导入整个文件夹，列表可搜索和筛选。\n- 免费的 Android 应用，随身携带歌曲。\n- 无需互联网，无需账户，没有遥测。\n- 界面和指南支持八种语言。\n- 自本版本发布起提供 5 年安全更新。"
+        "full": "靠听来找出一首歌的和弦很费时间，而网上找到的和弦往往与录音不同步。ChordStream 从你已有的音频文件出发：聆听歌曲，识别和弦，并让它们随音乐滚动，方便你用吉他或钢琴伴奏。\n\n导入你的歌曲\n拖入一个文件或整个文件夹：mp3、wav、flac、m4a、aac、ogg、opus 和 wma。分析使用在你电脑上运行的人工智能模型。歌曲保存在带有搜索、筛选和排序的列表中，原始文件绝不会被修改。\n\n为歌曲伴奏\n大字显示当前要弹的和弦、下一个和弦以及还剩几拍。每个和弦都有吉他指法图（可切换其他把位）和钢琴指法图。可放慢到 40% 而不改变音调，重复难弹的小节，打开节拍器，或让程序用真实乐器录制的音色弹奏和弦。\n\n歌词与人声\nChordStream 识别歌词，并把和弦写在歌词上方。它还可以把人声与伴奏分离：调低人声自己来唱，或只保留人声为其伴奏。\n\n修正与打印\n分析并非万无一失：只需点击几下即可修正和弦和歌词，而且随时可以撤销。然后可以打印和弦谱，或保存为 PDF。\n\n也能在手机上使用\n免费的 Android 应用为可选项，可在本程序的网站获取，让你随身携带在电脑上准备好的歌曲，以及和弦、歌词和练习工具。\n\n一切都留在你的电脑上\n没有账户，没有广告，没有遥测。程序不连接互联网：歌曲、和弦、歌词和修正都保存在你的“文档”文件夹中。\n\n它不能做什么\n它识别大三、小三、属七、大七和小七和弦：更复杂的和弦会写成其中最接近的一种。它不写旋律、独奏或乐谱。结果因歌曲而异：请先试听再使用。ChordStream 不包含歌曲：请只使用你有权使用的录音。\n\n系统要求\n64 位的 Windows 10（版本 1809）或 Windows 11，8 GB 内存，以及约 8 GB 的可用磁盘空间。一首歌曲的和弦通常不到一分钟即可完成。分离人声和识别歌词在配有较新 NVIDIA 显卡时需要一到两分钟，没有显卡则需要更长时间，具体取决于电脑。\n\n- 从音频文件识别歌曲的和弦。\n- 和弦随音乐同步滚动。\n- 吉他指法图（多种把位）和钢琴指法图。\n- 识别歌词，并把和弦写在上方。\n- 分离人声与伴奏，各有独立音量。\n- 用钢琴、民谣吉他或古典吉他弹奏和弦。\n- 速度 40% 至 120%，音调不变。\n- 重复你选择的小节。\n- 节拍器跟随歌曲的真实速度。\n- 修正和弦与歌词，可撤销和重做。\n- 和弦可写成 C D E 或 Do Re Mi。\n- 打印并保存为 PDF。\n- 导入整个文件夹，列表可搜索和筛选。\n- 免费的 Android 应用，随身携带歌曲。\n- 无需互联网，无需账户，没有遥测。\n- 界面和指南支持八种语言。\n- 自本版本发布起提供 5 年安全更新。"
       }
     },
     "images": {
       "it": [
         {
-          "src": "./assets/screens/chordstream-it-01.png",
+          "src": "./assets/screens/ChordStream-it-01.png",
           "label": "Gli accordi del brano, a tempo con la musica"
         },
         {
-          "src": "./assets/screens/chordstream-it-02.png",
+          "src": "./assets/screens/ChordStream-it-02.png",
           "label": "Come si suonano, con la chitarra e con il pianoforte"
         },
         {
-          "src": "./assets/screens/chordstream-it-03.png",
+          "src": "./assets/screens/ChordStream-it-03.png",
           "label": "Le parole della canzone con gli accordi sopra"
         },
         {
-          "src": "./assets/screens/chordstream-it-04.png",
+          "src": "./assets/screens/ChordStream-it-04.png",
           "label": "Togli la voce, rallenta e ripeti le battute difficili"
         },
         {
-          "src": "./assets/screens/chordstream-it-05.png",
+          "src": "./assets/screens/ChordStream-it-05.png",
           "label": "Correggi un accordo con pochi clic"
         },
         {
-          "src": "./assets/screens/chordstream-it-06.png",
+          "src": "./assets/screens/ChordStream-it-06.png",
           "label": "Importa i tuoi brani: l'analisi si fa sul tuo PC"
         },
         {
-          "src": "./assets/screens/chordstream-it-07.png",
+          "src": "./assets/screens/ChordStream-it-07.png",
           "label": "Stampa il foglio o salvalo in PDF"
         },
         {
-          "src": "./assets/screens/chordstream-it-08.png",
+          "src": "./assets/screens/ChordStream-it-08.png",
           "label": "Nessun account e nessun collegamento a Internet"
         }
       ],
       "en": [
         {
-          "src": "./assets/screens/chordstream-en-01.png",
+          "src": "./assets/screens/ChordStream-en-01.png",
           "label": "The chords of the song, in time with the music"
         },
         {
-          "src": "./assets/screens/chordstream-en-02.png",
+          "src": "./assets/screens/ChordStream-en-02.png",
           "label": "How to play them, on guitar and on piano"
         },
         {
-          "src": "./assets/screens/chordstream-en-03.png",
+          "src": "./assets/screens/ChordStream-en-03.png",
           "label": "The words of the song with the chords above"
         },
         {
-          "src": "./assets/screens/chordstream-en-04.png",
+          "src": "./assets/screens/ChordStream-en-04.png",
           "label": "Remove the vocals, slow down and repeat difficult bars"
         },
         {
-          "src": "./assets/screens/chordstream-en-05.png",
+          "src": "./assets/screens/ChordStream-en-05.png",
           "label": "Correct a chord in a few clicks"
         },
         {
-          "src": "./assets/screens/chordstream-en-06.png",
+          "src": "./assets/screens/ChordStream-en-06.png",
           "label": "Import your songs: the analysis runs on your PC"
         },
         {
-          "src": "./assets/screens/chordstream-en-07.png",
+          "src": "./assets/screens/ChordStream-en-07.png",
           "label": "Print the sheet or save it as a PDF"
         },
         {
-          "src": "./assets/screens/chordstream-en-08.png",
+          "src": "./assets/screens/ChordStream-en-08.png",
           "label": "No account and no Internet connection"
         }
       ],
       "es": [
         {
-          "src": "./assets/screens/chordstream-es-01.png",
+          "src": "./assets/screens/ChordStream-es-01.png",
           "label": "Los acordes de la canción, a tiempo con la música"
         },
         {
-          "src": "./assets/screens/chordstream-es-02.png",
+          "src": "./assets/screens/ChordStream-es-02.png",
           "label": "Cómo se tocan, con la guitarra y con el piano"
         },
         {
-          "src": "./assets/screens/chordstream-es-03.png",
+          "src": "./assets/screens/ChordStream-es-03.png",
           "label": "La letra de la canción con los acordes encima"
         },
         {
-          "src": "./assets/screens/chordstream-es-04.png",
+          "src": "./assets/screens/ChordStream-es-04.png",
           "label": "Quita la voz, ralentiza y repite los compases difíciles"
         },
         {
-          "src": "./assets/screens/chordstream-es-05.png",
+          "src": "./assets/screens/ChordStream-es-05.png",
           "label": "Corrige un acorde con unos clics"
         },
         {
-          "src": "./assets/screens/chordstream-es-06.png",
+          "src": "./assets/screens/ChordStream-es-06.png",
           "label": "Importa tus canciones: el análisis se hace en tu PC"
         },
         {
-          "src": "./assets/screens/chordstream-es-07.png",
+          "src": "./assets/screens/ChordStream-es-07.png",
           "label": "Imprime la hoja o guárdala en PDF"
         },
         {
-          "src": "./assets/screens/chordstream-es-08.png",
+          "src": "./assets/screens/ChordStream-es-08.png",
           "label": "Sin cuenta y sin conexión a Internet"
         }
       ],
       "fr": [
         {
-          "src": "./assets/screens/chordstream-fr-01.png",
+          "src": "./assets/screens/ChordStream-fr-01.png",
           "label": "Les accords du morceau, en rythme avec la musique"
         },
         {
-          "src": "./assets/screens/chordstream-fr-02.png",
+          "src": "./assets/screens/ChordStream-fr-02.png",
           "label": "Comment les jouer, à la guitare et au piano"
         },
         {
-          "src": "./assets/screens/chordstream-fr-03.png",
+          "src": "./assets/screens/ChordStream-fr-03.png",
           "label": "Les paroles de la chanson avec les accords au-dessus"
         },
         {
-          "src": "./assets/screens/chordstream-fr-04.png",
+          "src": "./assets/screens/ChordStream-fr-04.png",
           "label": "Enlevez la voix, ralentissez et répétez les mesures difficiles"
         },
         {
-          "src": "./assets/screens/chordstream-fr-05.png",
+          "src": "./assets/screens/ChordStream-fr-05.png",
           "label": "Corrigez un accord en quelques clics"
         },
         {
-          "src": "./assets/screens/chordstream-fr-06.png",
+          "src": "./assets/screens/ChordStream-fr-06.png",
           "label": "Importez vos morceaux : l'analyse se fait sur votre PC"
         },
         {
-          "src": "./assets/screens/chordstream-fr-07.png",
+          "src": "./assets/screens/ChordStream-fr-07.png",
           "label": "Imprimez la feuille ou enregistrez-la en PDF"
         },
         {
-          "src": "./assets/screens/chordstream-fr-08.png",
+          "src": "./assets/screens/ChordStream-fr-08.png",
           "label": "Aucun compte et aucune connexion à Internet"
         }
       ],
       "de": [
         {
-          "src": "./assets/screens/chordstream-de-01.png",
+          "src": "./assets/screens/ChordStream-de-01.png",
           "label": "Die Akkorde des Songs, im Takt der Musik"
         },
         {
-          "src": "./assets/screens/chordstream-de-02.png",
+          "src": "./assets/screens/ChordStream-de-02.png",
           "label": "So spielst du sie, auf der Gitarre und am Klavier"
         },
         {
-          "src": "./assets/screens/chordstream-de-03.png",
+          "src": "./assets/screens/ChordStream-de-03.png",
           "label": "Der Text des Songs mit den Akkorden darüber"
         },
         {
-          "src": "./assets/screens/chordstream-de-04.png",
+          "src": "./assets/screens/ChordStream-de-04.png",
           "label": "Stimme aus, langsamer, schwierige Takte wiederholen"
         },
         {
-          "src": "./assets/screens/chordstream-de-05.png",
+          "src": "./assets/screens/ChordStream-de-05.png",
           "label": "Korrigiere einen Akkord mit wenigen Klicks"
         },
         {
-          "src": "./assets/screens/chordstream-de-06.png",
+          "src": "./assets/screens/ChordStream-de-06.png",
           "label": "Importiere deine Songs: Die Analyse läuft auf deinem PC"
         },
         {
-          "src": "./assets/screens/chordstream-de-07.png",
+          "src": "./assets/screens/ChordStream-de-07.png",
           "label": "Drucke das Blatt oder speichere es als PDF"
         },
         {
-          "src": "./assets/screens/chordstream-de-08.png",
+          "src": "./assets/screens/ChordStream-de-08.png",
           "label": "Kein Konto und keine Internetverbindung"
         }
       ],
       "zh": [
         {
-          "src": "./assets/screens/chordstream-zh-01.png",
+          "src": "./assets/screens/ChordStream-zh-01.png",
           "label": "歌曲的和弦，与音乐同步"
         },
         {
-          "src": "./assets/screens/chordstream-zh-02.png",
+          "src": "./assets/screens/ChordStream-zh-02.png",
           "label": "用吉他和钢琴怎么弹"
         },
         {
-          "src": "./assets/screens/chordstream-zh-03.png",
+          "src": "./assets/screens/ChordStream-zh-03.png",
           "label": "歌词与上方的和弦"
         },
         {
-          "src": "./assets/screens/chordstream-zh-04.png",
+          "src": "./assets/screens/ChordStream-zh-04.png",
           "label": "去除人声，放慢速度，重复难弹的小节"
         },
         {
-          "src": "./assets/screens/chordstream-zh-05.png",
+          "src": "./assets/screens/ChordStream-zh-05.png",
           "label": "点击几下即可修正和弦"
         },
         {
-          "src": "./assets/screens/chordstream-zh-06.png",
+          "src": "./assets/screens/ChordStream-zh-06.png",
           "label": "导入你的歌曲：分析在你的电脑上完成"
         },
         {
-          "src": "./assets/screens/chordstream-zh-07.png",
+          "src": "./assets/screens/ChordStream-zh-07.png",
           "label": "打印和弦谱或保存为 PDF"
         },
         {
-          "src": "./assets/screens/chordstream-zh-08.png",
+          "src": "./assets/screens/ChordStream-zh-08.png",
           "label": "无需账户，无需连接互联网"
         }
       ]
